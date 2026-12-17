@@ -236,6 +236,34 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
 .hero-products img{height:150px;width:auto;object-fit:contain;mix-blend-mode:multiply;filter:drop-shadow(0 10px 14px rgba(60,45,20,.25))}
 .hero-products img.jar{height:105px}
 @media(max-width:560px){.hero-inner{margin:12px;padding:24px 18px}.hero-products img{height:110px}.hero-products img.jar{height:80px}}
+
+/* lotion + badge redesign (2026-12-17) */
+.visual .badge{width:auto;height:auto;border-radius:999px;transform:none;flex-direction:row;gap:6px;
+  padding:9px 16px;font-size:14px;letter-spacing:.08em;background:#7a4a63;border:2px solid #fffdf7}
+.visual .badge small{font-size:15px;font-weight:800}
+.lotion-grid{gap:18px}
+.lotion-item{background:#fff;border:2px solid var(--gold-soft);border-radius:20px;padding:22px 20px;
+  box-shadow:0 10px 24px rgba(90,70,30,.10)}
+.lotion-item h4{font-size:23px;line-height:1.4}
+.lotion-item .spec{font-size:13px;color:#8a6d2f}
+.lotion-item .catch{font-size:16.5px;color:#2f5d3a;background:#eef4e4;border-radius:10px;padding:10px 12px}
+.lotion-item .desc{font-size:15.5px;line-height:1.95;color:#3f3529}
+.lotion-photo{display:block;height:190px;width:auto;max-width:70%;object-fit:contain;margin:8px auto;
+  mix-blend-mode:multiply;filter:drop-shadow(0 10px 14px rgba(60,45,20,.22))}
+.lotion-item .price-row{background:#fdf6ea;border:1px solid var(--gold-soft);padding:16px}
+.price-row .regular{font-size:14.5px;color:#6b5a44}
+.price-row .label{display:inline-block;background:#7a4a63;color:#fff;border-radius:999px;
+  padding:3px 12px;font-size:13px;letter-spacing:.1em;margin:4px 0}
+.price-row .saving{font-size:14px}
+.compare-wrap{overflow:visible;border:none}
+table.compare{min-width:0;font-size:15px}
+@media(max-width:760px){
+  table.compare,table.compare tbody,table.compare tr,table.compare th,table.compare td{display:block;width:100%}
+  table.compare tr{border:1px solid var(--gold-soft);border-radius:14px;margin-bottom:14px;overflow:hidden;background:#fff}
+  table.compare th{background:#2f5d3a;color:#fffdf7}
+  table.compare td{border-bottom:1px dashed var(--line)}
+  table.compare td::before{content:attr(data-label);display:block;font-weight:800;color:#2f5d3a;margin-bottom:2px}
+}
 </style>
 </head>
 <body id="top">
@@ -305,7 +333,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
     <div class="visual v-rimp">
       <span class="tag">集中保湿</span>
       <img class="product" src="assets/product-rimp.png" alt="リンプル 30mL">
-      <span class="badge">30<small>% OFF</small></span>
+      <span class="badge">縁内価格<small>30% OFF</small></span>
     </div>
     <div class="body">
       <div class="spec">美容液 ・ 30mL ・ 約1〜1.5カ月分</div>
@@ -333,7 +361,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
     <div class="visual v-shiny">
       <span class="tag">透明感</span>
       <img class="product" src="assets/product-shiny.png" alt="シャイニーブラン 30mL">
-      <span class="badge">30<small>% OFF</small></span>
+      <span class="badge">縁内価格<small>30% OFF</small></span>
     </div>
     <div class="body">
       <div class="spec">美容液 ・ 30mL ・ 約1〜1.5カ月分</div>
@@ -361,7 +389,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
     <div class="visual v-canal">
       <span class="tag">濃密クリーム</span>
       <img class="product" src="assets/product-canal.png" alt="キャナルビジュー 30g">
-      <span class="badge">30<small>% OFF</small></span>
+      <span class="badge">縁内価格<small>30% OFF</small></span>
     </div>
     <div class="body">
       <div class="spec">美容クリーム ・ 30g</div>
@@ -391,7 +419,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
       <img class="product" src="assets/product-peau.png" alt="ピューローション 500mL">
       <img class="product" src="assets/product-omega.png" alt="ピューローションオメガ">
       <img class="product" src="assets/product-elotion.png" alt="エルローション 300mL">
-      <span class="badge">30<small>% OFF</small></span>
+      <span class="badge">縁内価格<small>30% OFF</small></span>
     </div>
     <div class="body">
       <div class="spec">化粧水 ・ 3種類から選べます</div>
@@ -403,6 +431,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
         <div class="lotion-item">
           <div class="spec">化粧水 ・ 500mL ・ 大容量</div>
           <h4>ピューローション</h4>
+          <img class="lotion-photo" src="assets/product-peau.png" alt="">
           <p class="catch">役割は「やわらかく整える」。ごわつきが気になる肌に。</p>
           <p class="desc">尿素・乳酸などを配合した、さらりとした化粧水です。肌をやわらかく整えたい方や、ローションパックをたっぷり楽しみたい方にもおすすめの大容量500mLです。</p>
           <div class="price-row">
@@ -416,6 +445,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
         <div class="lotion-item">
           <div class="spec">保湿化粧水 ・ 150mL／300mL</div>
           <h4>ピューローションオメガ</h4>
+          <img class="lotion-photo" src="assets/product-omega.png" alt="">
           <p class="catch">役割は「うるおいを重ねる」。乾燥が気になる冬の肌に。</p>
           <p class="desc">乾燥しやすい肌を考えた保湿化粧水です。ウメ果実エキスやクダモノトケイソウ果実エキスなどの保湿成分を配合し、さらりとした使用感で肌にうるおいを与えます。たっぷり使いたい方には300mLもご用意しています。</p>
           <div class="price-row">
@@ -433,6 +463,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
         <div class="lotion-item">
           <div class="spec">化粧水 ・ 300mL</div>
           <h4>エルローション</h4>
+          <img class="lotion-photo" src="assets/product-elotion.png" alt="">
           <p class="catch">役割は「ハリ・キメを整える」。年齢に応じたうるおいケアを毎日に。</p>
           <p class="desc">アーチチョーク葉エキスなどを配合した、軽やかな使用感の化粧水です。アカツメクサ花エキスや加水分解ヒアルロン酸も配合し、肌のキメを整え、うるおいを与えます。</p>
           <div class="price-row">
@@ -447,10 +478,10 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
       <div class="panel"><h4>あなたの肌には、どの化粧水？</h4>
       <div class="compare-wrap"><table class="compare">
         <tr><th></th><th>ピューローション<br>500mL</th><th>ピューローションオメガ<br>150mL／300mL</th><th>エルローション<br>300mL</th></tr>
-        <tr><th>目的</th><td>やわらかく整える</td><td>うるおいを重ねる</td><td>ハリ・キメを整える</td></tr>
-        <tr><th>気になる悩み</th><td>肌のごわつき、ざらつき感</td><td>乾燥、冬のうるおい不足</td><td>年齢に応じたケア、キメの乱れ</td></tr>
-        <tr><th>注目成分</th><td>尿素・乳酸</td><td>ウメ果実エキス、クダモノトケイソウ果実エキス</td><td>アーチチョーク葉エキス、アカツメクサ花エキス、加水分解ヒアルロン酸</td></tr>
-        <tr><th>おすすめの使い方</th><td>たっぷり使ってローションパックにも</td><td>数回に分けて重ねづけ</td><td>朝晩、顔全体と首すじへなじませる</td></tr>
+        <tr><th>目的</th><td data-label="ピューローション 500mL">やわらかく整える</td><td data-label="ピューローションオメガ">うるおいを重ねる</td><td data-label="エルローション 300mL">ハリ・キメを整える</td></tr>
+        <tr><th>気になる悩み</th><td data-label="ピューローション 500mL">肌のごわつき、ざらつき感</td><td data-label="ピューローションオメガ">乾燥、冬のうるおい不足</td><td data-label="エルローション 300mL">年齢に応じたケア、キメの乱れ</td></tr>
+        <tr><th>注目成分</th><td data-label="ピューローション 500mL">尿素・乳酸</td><td data-label="ピューローションオメガ">ウメ果実エキス、クダモノトケイソウ果実エキス</td><td data-label="エルローション 300mL">アーチチョーク葉エキス、アカツメクサ花エキス、加水分解ヒアルロン酸</td></tr>
+        <tr><th>おすすめの使い方</th><td data-label="ピューローション 500mL">たっぷり使ってローションパックにも</td><td data-label="ピューローションオメガ">数回に分けて重ねづけ</td><td data-label="エルローション 300mL">朝晩、顔全体と首すじへなじませる</td></tr>
       </table></div></div>
       <div class="column"><h4>冬のローションパック</h4>
       <p>乾燥が気になる日は、化粧水を含ませたコットンを気になる部分にのせて、短時間のローションパックを。たっぷり使えるピューローション500mLが便利です。パックのあとは美容液とクリームでうるおいを守りましょう。長くのせすぎるとかえって乾燥を感じることがあるため、コットンが乾く前に外してください。</p></div>
@@ -480,7 +511,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
 <div class="visual v-collagen">
 <span class="tag">インナーケア</span>
 <img class="product blend" src="assets/product-collagen.png" alt="リアルエステコラーゲンPRO 180g">
-<span class="badge">30<small>% OFF</small></span>
+<span class="badge">縁内価格<small>30% OFF</small></span>
 </div>
 <div class="body">
 <div class="spec">インナーケア ・ 180g ・ 約30回分</div>
@@ -509,7 +540,7 @@ h1,h2.sec,.body h3,header.site{font-family:"Hiragino Mincho ProN","Yu Mincho","N
 <div class="visual v-supple">
 <span class="tag">ヘアケア</span>
 <img class="product blend" src="assets/product-supple.png" alt="サプルプラス シャンプー 300g">
-<span class="badge">30<small>% OFF</small></span>
+<span class="badge">縁内価格<small>30% OFF</small></span>
 </div>
 <div class="body">
 <div class="spec">シャンプー ・ 300g ・ ノンシリコン</div>
